@@ -1,3 +1,3 @@
-Əlizaman Bayramov
-20 Yaş
-SE201
+Ad Soyad: Alzaman Bayramov
+Yaş: 20
+Qrup: SE201
